@@ -1,0 +1,14 @@
+{
+  "name": "bl0ck3d-api",
+  "version": "0.1.0",
+  "description": "bl0ck3d API — reference backend implementation (LGPL 3.0)",
+  "license": "LGPL-3.0-only",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "compression": "^1.7.4",
+    "express": "^4.21.0"
+  }
+}
